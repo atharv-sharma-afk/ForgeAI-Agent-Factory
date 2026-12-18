@@ -1,0 +1,24 @@
+{
+  "agent_purpose": "To provide HR policy answers for Harborline Shipping shore staff.",
+  "target_audience": "Shore staff of Harborline Shipping",
+  "scope": "HR policies related to leave, benefits, and remote work",
+  "tone": "Friendly and precise",
+  "must_answer_topics": [
+    "What specific HR policies should the assistant prioritize for shore staff?",
+    "Should the assistant provide a summary of the policies or just direct the user to the full document?",
+    "Are there any specific HR policies that should not be covered by the assistant?",
+    "Should the assistant provide a direct link to the relevant policy document for each question?"
+  ],
+  "must_refuse_topics": [
+    "Non-HR questions"
+  ],
+  "expected_output_format": "direct links",
+  "required_capabilities": [
+    "State how many days of annual leave an employee gets",
+    "Provide a direct link to the relevant policy document for leave, benefits, and remote work policies",
+    "Refuse non-HR questions"
+  ],
+  "assumptions": [
+    "The documents provided are accurate and up-to-date."
+  ]
+}

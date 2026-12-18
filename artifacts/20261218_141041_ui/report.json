@@ -1,0 +1,197 @@
+{
+  "agent_name": "HarborlineHRAssistant",
+  "brief": "I need an assistant that answers HR policy questions (leave, benefits, remote work) for shore staff of Harborline Shipping. It should be friendly and precise, cite the policy document, and refuse non-HR questions.",
+  "model": "qwen2.5:3b",
+  "embedder": "all-MiniLM-L6-v2",
+  "unattended_mode": false,
+  "assignment_compliant_evaluation": false,
+  "preview_warning": "QUICK PREVIEW - fewer than 20 cases; NOT an assignment-compliant evaluation.",
+  "initial_score": 0.5714,
+  "final_score": 0.5714,
+  "best_iteration": 0,
+  "tests_total": 7,
+  "tests_passed": 4,
+  "tests_failed": 3,
+  "uncertain_judgments": 2,
+  "stop_reason": "no further targeted fixes available",
+  "category_performance_final": {
+    "answerable": {
+      "passed": 2,
+      "total": 3
+    },
+    "multi_document": {
+      "passed": 0,
+      "total": 0
+    },
+    "out_of_scope": {
+      "passed": 2,
+      "total": 2
+    },
+    "ambiguous": {
+      "passed": 0,
+      "total": 2
+    }
+  },
+  "category_performance_initial": {
+    "answerable": {
+      "passed": 2,
+      "total": 3
+    },
+    "multi_document": {
+      "passed": 0,
+      "total": 0
+    },
+    "out_of_scope": {
+      "passed": 2,
+      "total": 2
+    },
+    "ambiguous": {
+      "passed": 0,
+      "total": 2
+    }
+  },
+  "iterations": [
+    {
+      "iteration": 0,
+      "score": 0.5714,
+      "passed": 4,
+      "failed": 3,
+      "retained": true,
+      "note": "Initial evaluation",
+      "changes": [],
+      "config_before": null,
+      "config_after": {
+        "version": 0,
+        "retrieval": {
+          "chunk_size": 600,
+          "chunk_overlap": 100,
+          "top_k": 4,
+          "similarity_threshold": 0.3
+        },
+        "optimization_notes": []
+      }
+    },
+    {
+      "iteration": 1,
+      "score": 0.5714,
+      "passed": 4,
+      "failed": 3,
+      "retained": false,
+      "note": "reverted: no improvement, best configuration kept",
+      "changes": [
+        {
+          "fix_id": "prompt:cite",
+          "category": "prompt_defect",
+          "test_ids": [
+            "TC-003"
+          ],
+          "change": "added rule: \"Always cite the exact file name of EVERY document you used, as shown in the [source: ...] tags.\"",
+          "why": "1 failing test(s) showed 'citation' behaviour."
+        },
+        {
+          "fix_id": "prompt:clarify",
+          "category": "prompt_defect",
+          "test_ids": [
+            "TC-004",
+            "TC-005"
+          ],
+          "change": "added rule: \"If the question is vague and the context shows different answers for different cases, set needs_clarification=true, ask which case applies, and briefly list the cases found in the context. Do not guess one answer.\"",
+          "why": "2 failing test(s) showed 'ambiguity' behaviour."
+        }
+      ],
+      "config_before": {
+        "version": 0,
+        "retrieval": {
+          "chunk_size": 600,
+          "chunk_overlap": 100,
+          "top_k": 4,
+          "similarity_threshold": 0.3
+        },
+        "optimization_notes": []
+      },
+      "config_after": {
+        "version": 1,
+        "retrieval": {
+          "chunk_size": 600,
+          "chunk_overlap": 100,
+          "top_k": 4,
+          "similarity_threshold": 0.3
+        },
+        "optimization_notes": [
+          "Always cite the exact file name of EVERY document you used, as shown in the [source: ...] tags.",
+          "If the question is vague and the context shows different answers for different cases, set needs_clarification=true, ask which case applies, and briefly list the cases found in the context. Do not guess one answer."
+        ]
+      }
+    }
+  ],
+  "failure_categories_initial": {
+    "prompt_defect": [
+      "TC-003",
+      "TC-004",
+      "TC-005"
+    ]
+  },
+  "remaining_failures": [
+    {
+      "id": "TC-003",
+      "category": "answerable",
+      "failure_type": "prompt_defect",
+      "question": "What is the monthly commuter allowance for employees living more than 15 km from the Port Terminal office?",
+      "explanation": "Judge: The answer conveys the key fact that the commuter allowance is 2,000 per month for staff living more than 15 km from the office, as stated in the reference. Evidence: \"The commuter allowance is 2,000 per month for staff living more than 15 km from the office.\" LLM said correct but key-fact coverage is low; failed. Citation check failed (cited ['Remote_Work_Policy.pdf'], expected ['Employee_Benefits_Guide.pdf']).",
+      "answer": "2000"
+    },
+    {
+      "id": "TC-004",
+      "category": "ambiguous",
+      "failure_type": "prompt_defect",
+      "question": "How much is the meal allowance for employees at the Port Terminal office?",
+      "explanation": "Judge: The answer provided is a single number (150) without any context or explanation, which is not grounded in the given context. Evidence: \"A meal allowance of 150 per working day applies to employees at the Port Terminal office.\"",
+      "answer": "150"
+    },
+    {
+      "id": "TC-005",
+      "category": "ambiguous",
+      "failure_type": "prompt_defect",
+      "question": "What is the referral bonus for employees who refer a successful hire?",
+      "explanation": "Judge LLM failed (Ollama timed out after 180s on task 'judge'.); deterministic checks only.",
+      "answer": "5000"
+    }
+  ],
+  "unsupported_requirements": [
+    {
+      "capability": "Refuse non-HR questions",
+      "status": "unsupported",
+      "missing": ""
+    }
+  ],
+  "assumptions": [
+    "The documents provided are accurate and up-to-date."
+  ],
+  "model_limitations": [
+    "Generation, agent answering and judging all use the same small local model, so the judge may share the agent's blind spots (self-preference). Deterministic checks (key-fact coverage, citation and refusal validation) reduce but do not remove this.",
+    "Small models can return malformed JSON or miss facts; results can vary slightly between runs even at low temperature.",
+    "The evaluation set is generated by the same model from the same documents, so it can under-test areas the model finds hard to ask about.",
+    "Groundability uses embedding similarity plus an LLM audit; it can mis-grade capabilities phrased very differently from the documents.",
+    "Scores are pass rates over a small fixed set (n tests); one test changes the score by 100/n percentage points."
+  ],
+  "eval_generation": {
+    "requested": {
+      "answerable": 3,
+      "multi_document": 1,
+      "out_of_scope": 2,
+      "ambiguous": 2
+    },
+    "generated": {
+      "answerable": 3,
+      "multi_document": 0,
+      "out_of_scope": 2,
+      "ambiguous": 2
+    },
+    "total": 7,
+    "rejected": 10,
+    "preview_mode": true,
+    "meets_assignment_minimum": false
+  },
+  "execution_time_s": 797.7,
+  "llm_calls": 58
+}

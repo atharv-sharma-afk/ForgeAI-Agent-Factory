@@ -1,0 +1,21 @@
+part_id,part_name,category,supplier,unit_price_usd,stock_on_hand,reorder_point,lead_time_days
+SP-1001,Fuel injector nozzle,Engine,NordMarine Components AS,185.0,12,4,14
+SP-1002,Piston ring set,Engine,NordMarine Components AS,640.0,5,2,14
+SP-1003,Fuel filter element,Engine,NordMarine Components AS,42.5,40,15,14
+SP-1004,Turbocharger cartridge,Engine,NordMarine Components AS,4200.0,1,1,14
+SP-1005,Cylinder head gasket,Engine,NordMarine Components AS,310.0,6,2,14
+SP-1006,Ball valve 2 inch,Valves,Pacific Valve and Pump Co.,96.0,18,6,21
+SP-1007,Butterfly valve DN100,Valves,Pacific Valve and Pump Co.,280.0,7,3,21
+SP-1008,Centrifugal pump impeller,Pumps,Pacific Valve and Pump Co.,515.0,4,2,21
+SP-1009,Bilge pump 24V,Pumps,Pacific Valve and Pump Co.,740.0,3,2,21
+SP-1010,Mechanical shaft seal,Seals,Pacific Valve and Pump Co.,128.0,20,8,21
+SP-1011,O-ring kit assorted,Seals,Pacific Valve and Pump Co.,35.0,25,10,21
+SP-1012,Navigation light LED,Electrical,Gulf Electrical Marine LLC,88.0,14,6,10
+SP-1013,Circuit breaker 63A,Electrical,Gulf Electrical Marine LLC,64.0,22,8,10
+SP-1014,Marine cable 3x2.5mm per metre,Electrical,Gulf Electrical Marine LLC,7.8,300,100,10
+SP-1015,Temperature sensor PT100,Electrical,Gulf Electrical Marine LLC,53.0,16,5,10
+SP-1016,Alternator voltage regulator,Electrical,Gulf Electrical Marine LLC,270.0,3,2,10
+SP-1017,Life jacket SOLAS adult,Safety,Rotterdam Safety Supply BV,58.0,60,40,8
+SP-1018,Immersion suit,Safety,Rotterdam Safety Supply BV,410.0,24,20,8
+SP-1019,Fire extinguisher 9kg CO2,Safety,Rotterdam Safety Supply BV,175.0,12,10,8
+SP-1020,Lifebuoy with light,Safety,Rotterdam Safety Supply BV,92.0,8,6,8

@@ -1,0 +1,12 @@
+You are planning which tools an agent needs. Available tools:
+- csv_lookup: look up rows in an uploaded CSV file
+- calculator: arithmetic (totals, costs, percentages)
+- current_date: today's date (deadlines, days remaining)
+- weather: live weather for a city
+
+AGENT PURPOSE: {{purpose}}
+CAPABILITIES: {{capabilities}}
+UPLOADED FILE TYPES: {{file_types}}
+
+Choose ONLY tools that the capabilities genuinely need. Choose none if none is needed.
+Reply with ONLY JSON: {"tools":["tool_name"]}

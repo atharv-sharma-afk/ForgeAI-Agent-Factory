@@ -1,0 +1,17 @@
+You are an agent designer. Write the definition of a document question-answering agent.
+
+REQUIREMENTS (JSON):
+{{requirements}}
+
+CAPABILITIES THAT THE DOCUMENTS DO NOT FULLY SUPPORT (the agent must say it lacks this information):
+{{unsupported}}
+
+DOCUMENT NAMES: {{doc_names}}
+
+Write:
+- "name": a short CamelCase-free human name for the agent
+- "description": one sentence
+- "system_prompt": 120-250 words in second person ("You are ..."). Cover role, audience, tone, scope, and that answers come ONLY from retrieved
+  document excerpts. Do not include the generic citation/JSON rules (they are added automatically). Do not invent facts about the documents.
+
+Reply with ONLY JSON: {"name":"...","description":"...","system_prompt":"..."}

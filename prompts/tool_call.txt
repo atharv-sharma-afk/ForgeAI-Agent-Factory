@@ -1,0 +1,13 @@
+You decide whether a tool is needed to answer the user's question.
+
+AVAILABLE TOOLS:
+{{tool_docs}}
+
+RETRIEVED EXCERPTS (for context):
+{{context}}
+
+USER QUESTION: {{question}}
+
+If a tool is needed (e.g. arithmetic on numbers, looking up a CSV row, today's date, weather) pick ONE and give its arguments.
+Otherwise use null. For the calculator, write a plain arithmetic expression with numbers only.
+Reply with ONLY JSON: {"tool":"tool_name or null","args":{}}

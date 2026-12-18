@@ -1,0 +1,5 @@
+Hardware Policy - Nimbus Labs
+
+Laptop refresh: Laptops are replaced every 4 years. Developers may request a 32 GB RAM configuration with manager approval. Lost or stolen devices must be reported to the helpdesk within 24 hours.
+
+Peripherals: Each employee may claim one monitor and one keyboard-mouse set. Personal USB storage devices are not permitted on company laptops. Software installation requires an approved request through the service portal; approval takes up to 3 business days.

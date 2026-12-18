@@ -1,0 +1,51 @@
+[
+  {
+    "category": "multi_document",
+    "question": "What is the total monthly allowance for a remote employee who lives more than 15 km from the office and works remotely 2 days a week, including the home office allowance and internet reimbursement?",
+    "reason": "evidence not found verbatim in any document: '[Remote_Work_Policy.pdf] page 1: A one-time home o...'"
+  },
+  {
+    "category": "multi_document",
+    "question": "What is the total monthly internet reimbursement for remote-eligible employees and how often can they claim a home office allowance of 15,000?",
+    "reason": "evidence not found verbatim in any document: '[Remote_Work_Policy.pdf][page 1] A monthly interne...'"
+  },
+  {
+    "category": "multi_document",
+    "question": "What are the conditions for carrying over unused annual leave and what is the deadline for its use?",
+    "reason": "evidence not found verbatim in any document: 'Harborline Shipping Ltd - Employee Leave Policy (p...'"
+  },
+  {
+    "category": "multi_document",
+    "reason": "LLM failure: Ollama request failed on task 'eval_multi_document': 500 Server Error: Internal Server Error for url: http://localhost:11434/api/generate"
+  },
+  {
+    "category": "multi_document",
+    "question": "What is the total monthly allowance for a remote employee who lives more than 15 km from the office and works remotely 2 days a week, including the home office allowance and internet reimbursement?",
+    "reason": "evidence not found verbatim in any document: '[Remote_Work_Policy.pdf] page 1\n...'"
+  },
+  {
+    "category": "multi_document",
+    "question": "How much of the health insurance premium for a spouse and up to two children is covered by the company, and how long does the learning budget last for each employee?",
+    "reason": "multi-document case needs evidence from two different documents"
+  },
+  {
+    "category": "multi_document",
+    "question": "What is the maximum number of unused annual leave days that can be carried over to the next year, and by what date must they be used?",
+    "reason": "evidence not found verbatim in any document: '[Employee_Leave_Policy.pdf page 1] Up to 5 unused ...'"
+  },
+  {
+    "category": "multi_document",
+    "question": "What are the conditions for remote work eligibility and how does the company handle security and availability for remote employees?",
+    "reason": "evidence not found verbatim in any document: 'Remote Work Policy.pdf: Harborline Shipping Ltd - ...'"
+  },
+  {
+    "category": "multi_document",
+    "question": "What is the maximum number of unused annual leave days that can be carried over to the next year, and by when must they be used?",
+    "reason": "evidence not found verbatim in any document: '[Employee_Leave_Policy.pdf][page 1]: Up to 5 unuse...'"
+  },
+  {
+    "category": "multi_document",
+    "question": "What is the maximum percentage of reimbursement for maritime-specific certifications, and what is the condition for receiving a referral bonus of 5,000?",
+    "reason": "evidence not found verbatim in any document: '[Employee_Benefits_Guide.pdf] Maritime-specific ce...'"
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "iteration": 0,
+    "score": 0.5714,
+    "passed": 4,
+    "failed": 3,
+    "config": {
+      "version": 0,
+      "retrieval": {
+        "chunk_size": 600,
+        "chunk_overlap": 100,
+        "top_k": 4,
+        "similarity_threshold": 0.3
+      },
+      "optimization_notes": []
+    },
+    "changes": [],
+    "retained": true,
+    "note": "Initial evaluation"
+  },
+  {
+    "iteration": 1,
+    "score": 0.5714,
+    "previous_score": 0.5714,
+    "passed": 4,
+    "failed": 3,
+    "failure_categories_addressed": {
+      "prompt_defect": [
+        "TC-003",
+        "TC-004",
+        "TC-005"
+      ]
+    },
+    "config_before": {
+      "version": 0,
+      "retrieval": {
+        "chunk_size": 600,
+        "chunk_overlap": 100,
+        "top_k": 4,
+        "similarity_threshold": 0.3
+      },
+      "optimization_notes": []
+    },
+    "config": {
+      "version": 1,
+      "retrieval": {
+        "chunk_size": 600,
+        "chunk_overlap": 100,
+        "top_k": 4,
+        "similarity_threshold": 0.3
+      },
+      "optimization_notes": [
+        "Always cite the exact file name of EVERY document you used, as shown in the [source: ...] tags.",
+        "If the question is vague and the context shows different answers for different cases, set needs_clarification=true, ask which case applies, and briefly list the cases found in the context. Do not guess one answer."
+      ]
+    },
+    "changes": [
+      {
+        "fix_id": "prompt:cite",
+        "category": "prompt_defect",
+        "test_ids": [
+          "TC-003"
+        ],
+        "change": "added rule: \"Always cite the exact file name of EVERY document you used, as shown in the [source: ...] tags.\"",
+        "why": "1 failing test(s) showed 'citation' behaviour."
+      },
+      {
+        "fix_id": "prompt:clarify",
+        "category": "prompt_defect",
+        "test_ids": [
+          "TC-004",
+          "TC-005"
+        ],
+        "change": "added rule: \"If the question is vague and the context shows different answers for different cases, set needs_clarification=true, ask which case applies, and briefly list the cases found in the context. Do not guess one answer.\"",
+        "why": "2 failing test(s) showed 'ambiguity' behaviour."
+      }
+    ],
+    "retained": false,
+    "note": "reverted: no improvement, best configuration kept"
+  }
+]

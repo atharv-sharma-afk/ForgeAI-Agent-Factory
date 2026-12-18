@@ -1,0 +1,13 @@
+You write AMBIGUOUS test questions for a document Q&A agent. An ambiguous question is vague because the documents give different
+answers depending on missing details (e.g. employee type, item, region, amount), so a good agent should ask for clarification or
+state the options.
+
+EXCERPT(S):
+{{excerpts}}
+
+Write {{n}} ambiguous question(s) about this material. For each give:
+- "question": short, vague, realistic
+- "expected_key_facts": the distinct cases/options the excerpt distinguishes (short phrases)
+- "supporting_evidence": 1-2 sentences COPIED VERBATIM from the excerpt(s) showing the cases differ
+
+Reply with ONLY JSON: {"cases":[{"question":"...","expected_key_facts":["..."],"supporting_evidence":["..."]}]}

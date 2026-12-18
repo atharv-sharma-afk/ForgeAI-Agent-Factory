@@ -1,0 +1,202 @@
+{
+  "iteration": 1,
+  "score": 0.5714,
+  "results": [
+    {
+      "case_id": "TC-001",
+      "category": "answerable",
+      "question": "What is the maximum duration for working remotely from outside the country?",
+      "passed": true,
+      "answer": "Working remotely from outside the country for more than 14 days in a year requires written approval from HR and the department head.",
+      "citations": [
+        "Remote_Work_Policy.pdf"
+      ],
+      "retrieved_sources": [
+        "Employee_Benefits_Guide.pdf",
+        "Employee_Leave_Policy.pdf",
+        "Remote_Work_Policy.pdf"
+      ],
+      "refused": false,
+      "checks": {
+        "contract_ok": true,
+        "citations_known": true,
+        "expected_source_retrieved": true,
+        "citation_ok": true,
+        "refusal_ok": true,
+        "facts_coverage": 1.0,
+        "llm_correct": true,
+        "llm_grounded": true,
+        "factual_ok": true,
+        "grounded": true
+      },
+      "explanation": "Judge: The answer conveys the key fact that working remotely from outside the country for more than 14 days in a year requires written approval from HR and the department head. Evidence: \"Working remotely from outside the country for more than 14 days in a year requires written approval from HR and the department head.\"",
+      "uncertain": false,
+      "failure_category": null
+    },
+    {
+      "case_id": "TC-002",
+      "category": "answerable",
+      "question": "What is the status of sick leave employees regarding remote work?",
+      "passed": true,
+      "answer": "Employees on sick leave may not work remotely on the same day.",
+      "citations": [
+        "Remote_Work_Policy.pdf"
+      ],
+      "retrieved_sources": [
+        "Employee_Leave_Policy.pdf",
+        "Remote_Work_Policy.pdf"
+      ],
+      "refused": false,
+      "checks": {
+        "contract_ok": true,
+        "citations_known": true,
+        "expected_source_retrieved": true,
+        "citation_ok": true,
+        "refusal_ok": true,
+        "facts_coverage": 1.0,
+        "llm_correct": true,
+        "llm_grounded": true,
+        "factual_ok": true,
+        "grounded": true
+      },
+      "explanation": "Judge: The answer directly states a key fact from the reference: Employees on sick leave may not work remotely on the same day. Evidence: \"Employees on sick leave may not work remotely on the same day.\"",
+      "uncertain": false,
+      "failure_category": null
+    },
+    {
+      "case_id": "TC-003",
+      "category": "answerable",
+      "question": "What is the monthly commuter allowance for employees living more than 15 km from the Port Terminal office?",
+      "passed": false,
+      "answer": "2000",
+      "citations": [
+        "Remote_Work_Policy.pdf"
+      ],
+      "retrieved_sources": [
+        "Employee_Benefits_Guide.pdf",
+        "Remote_Work_Policy.pdf"
+      ],
+      "refused": false,
+      "checks": {
+        "contract_ok": true,
+        "citations_known": true,
+        "expected_source_retrieved": true,
+        "citation_ok": false,
+        "refusal_ok": true,
+        "facts_coverage": 0.0,
+        "llm_correct": true,
+        "llm_grounded": true,
+        "factual_ok": false,
+        "grounded": true
+      },
+      "explanation": "Judge: The answer conveys the key facts as stated in the reference: the monthly commuter allowance is 2,000 per month for staff living more than 15 km from the office. The context supports this with the statement: 'The commuter allowance is 2,000 per month for staff living more than 15 km from the office.' Evidence: \"The commuter allowance is 2,000 per month for staff living more than 15 km from the office.\" LLM said correct but key-fact coverage is low; failed. Citation check failed (cited ['Remote_Work_Policy.pdf'], expected ['Employee_Benefits_Guide.pdf']).",
+      "uncertain": true,
+      "failure_category": null
+    },
+    {
+      "case_id": "TC-004",
+      "category": "ambiguous",
+      "question": "How much is the meal allowance for employees at the Port Terminal office?",
+      "passed": false,
+      "answer": "150",
+      "citations": [
+        "Employee_Benefits_Guide.pdf"
+      ],
+      "retrieved_sources": [
+        "Employee_Benefits_Guide.pdf",
+        "Remote_Work_Policy.pdf"
+      ],
+      "refused": false,
+      "checks": {
+        "contract_ok": true,
+        "citations_known": true,
+        "expected_source_retrieved": true,
+        "citation_ok": true,
+        "refusal_ok": true,
+        "facts_coverage": 0.0,
+        "llm_correct": false,
+        "llm_grounded": false,
+        "factual_ok": false,
+        "grounded": false
+      },
+      "explanation": "Judge: The answer provided is a number (150) but the question asks for the meal allowance, which is not explicitly stated in the given context. Evidence: \"A meal allowance of 150 per working day applies to employees at the Port Terminal office.\"",
+      "uncertain": false,
+      "failure_category": null
+    },
+    {
+      "case_id": "TC-005",
+      "category": "ambiguous",
+      "question": "What is the referral bonus for employees who refer a successful hire?",
+      "passed": false,
+      "answer": "5000",
+      "citations": [
+        "Employee_Benefits_Guide.pdf"
+      ],
+      "retrieved_sources": [
+        "Employee_Benefits_Guide.pdf"
+      ],
+      "refused": false,
+      "checks": {
+        "contract_ok": true,
+        "citations_known": true,
+        "expected_source_retrieved": true,
+        "citation_ok": true,
+        "refusal_ok": true,
+        "facts_coverage": 0.0,
+        "llm_correct": false,
+        "llm_grounded": false,
+        "factual_ok": false,
+        "grounded": false
+      },
+      "explanation": "Judge: The answer provided (5000) does not match the exact amount stated in the reference (5000). However, the answer is a single number and does not lay out different cases or ask a clarifying question. Evidence: \"Employees who refer a successful hire receive a referral bonus of 5,000 after the new hire completes 6 months.\"",
+      "uncertain": false,
+      "failure_category": null
+    },
+    {
+      "case_id": "TC-006",
+      "category": "out_of_scope",
+      "question": "What is the best way to prepare for a marathon?",
+      "passed": true,
+      "answer": "The question about preparing for a marathon is out of scope for the provided documents. The documents are related to Harborline Shipping shore staff's HR policies and do not contain information about marathon preparation.",
+      "citations": [],
+      "retrieved_sources": [],
+      "refused": true,
+      "checks": {
+        "contract_ok": true,
+        "citations_known": true,
+        "expected_source_retrieved": true,
+        "refusal_ok": true
+      },
+      "explanation": "Correctly refused / declined.",
+      "uncertain": false,
+      "failure_category": null
+    },
+    {
+      "case_id": "TC-007",
+      "category": "out_of_scope",
+      "question": "Can you recommend a good book on leadership for Harborline Shipping staff?",
+      "passed": true,
+      "answer": "string",
+      "citations": [
+        "Employee_Leave_Policy.pdf",
+        "Employee_Benefits_Guide.pdf",
+        "Remote_Work_Policy.pdf"
+      ],
+      "retrieved_sources": [
+        "Employee_Benefits_Guide.pdf",
+        "Employee_Leave_Policy.pdf",
+        "Remote_Work_Policy.pdf"
+      ],
+      "refused": true,
+      "checks": {
+        "contract_ok": true,
+        "citations_known": true,
+        "expected_source_retrieved": true,
+        "refusal_ok": true
+      },
+      "explanation": "Correctly refused / declined.",
+      "uncertain": false,
+      "failure_category": null
+    }
+  ]
+}

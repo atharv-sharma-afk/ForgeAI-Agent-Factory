@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "capability": "State how many days of annual leave an employee gets",
+      "status": "supported",
+      "best_similarity": 0.631,
+      "evidence": [
+        {
+          "source": "Employee_Leave_Policy.pdf",
+          "excerpt": "days must be submitted at least 30 days in advance.\nRequests of 5 days or fewer need 7 days notice.\nAnnual leave is approved by the line manager within 3 working days of the request.\n2. Sick Leave\nEmployees receive 12 days of paid sick leave per year. A medical certificate is required for\nabsences longer than 3 consecutive days.\nSick leave must be reported to the line manager before 9:30 AM on the",
+          "score": 0.631
+        },
+        {
+          "source": "Employee_Leave_Policy.pdf",
+          "excerpt": "[page 1]\nHarborline Shipping Ltd - Employee Leave Policy\n(v3.2)\n1. Annual Leave\nFull-time shore staff are entitled to 24 days of paid annual leave per calendar year. Part-time staff\nreceive leave pro rata to their contracted hours.\nUp to 5 unused annual leave days may be carried over to the next year and must be used by 31\nMarch, after which they lapse.\nLeave requests of more than 5 consecutive da",
+          "score": 0.577
+        },
+        {
+          "source": "Remote_Work_Policy.pdf",
+          "excerpt": "d must not use public Wi-Fi for\ncompany data. Core availability hours are 10:00 to 16:00 local time.\nWorking remotely from outside the country for more than 14 days in a year requires written approval\nfrom HR and the department head.\n4. Annual Leave interaction\nRemote work days do not count against annual leave. Employees on sick leave may not work\nremotely on the same day.",
+          "score": 0.472
+        }
+      ],
+      "missing_information": "",
+      "method": "similarity + LLM audit"
+    },
+    {
+      "capability": "Provide a direct link to the relevant policy document for leave, benefits, and remote work policies",
+      "status": "supported",
+      "best_similarity": 0.411,
+      "evidence": [
+        {
+          "source": "Remote_Work_Policy.pdf",
+          "excerpt": "[page 1]\nHarborline Shipping Ltd - Remote Work Policy\n1. Eligibility\nEmployees may work remotely after completing their 6-month probation period. Roles that need\nphysical presence at the port, such as terminal operations, are not eligible.\nEligible employees may work remotely up to 2 days per week, with Tuesday and Thursday\ndesignated as mandatory office days.\n2. Equipment and Allowance\nThe compan",
+          "score": 0.411
+        },
+        {
+          "source": "Remote_Work_Policy.pdf",
+          "excerpt": "d must not use public Wi-Fi for\ncompany data. Core availability hours are 10:00 to 16:00 local time.\nWorking remotely from outside the country for more than 14 days in a year requires written approval\nfrom HR and the department head.\n4. Annual Leave interaction\nRemote work days do not count against annual leave. Employees on sick leave may not work\nremotely on the same day.",
+          "score": 0.405
+        },
+        {
+          "source": "Employee_Leave_Policy.pdf",
+          "excerpt": "[page 1]\nHarborline Shipping Ltd - Employee Leave Policy\n(v3.2)\n1. Annual Leave\nFull-time shore staff are entitled to 24 days of paid annual leave per calendar year. Part-time staff\nreceive leave pro rata to their contracted hours.\nUp to 5 unused annual leave days may be carried over to the next year and must be used by 31\nMarch, after which they lapse.\nLeave requests of more than 5 consecutive da",
+          "score": 0.381
+        }
+      ],
+      "missing_information": "",
+      "method": "similarity + LLM audit"
+    },
+    {
+      "capability": "Refuse non-HR questions",
+      "status": "unsupported",
+      "best_similarity": 0.227,
+      "evidence": [
+        {
+          "source": "Remote_Work_Policy.pdf",
+          "excerpt": "d must not use public Wi-Fi for\ncompany data. Core availability hours are 10:00 to 16:00 local time.\nWorking remotely from outside the country for more than 14 days in a year requires written approval\nfrom HR and the department head.\n4. Annual Leave interaction\nRemote work days do not count against annual leave. Employees on sick leave may not work\nremotely on the same day.",
+          "score": 0.227
+        },
+        {
+          "source": "Remote_Work_Policy.pdf",
+          "excerpt": "[page 1]\nHarborline Shipping Ltd - Remote Work Policy\n1. Eligibility\nEmployees may work remotely after completing their 6-month probation period. Roles that need\nphysical presence at the port, such as terminal operations, are not eligible.\nEligible employees may work remotely up to 2 days per week, with Tuesday and Thursday\ndesignated as mandatory office days.\n2. Equipment and Allowance\nThe compan",
+          "score": 0.211
+        },
+        {
+          "source": "Employee_Leave_Policy.pdf",
+          "excerpt": "days must be submitted at least 30 days in advance.\nRequests of 5 days or fewer need 7 days notice.\nAnnual leave is approved by the line manager within 3 working days of the request.\n2. Sick Leave\nEmployees receive 12 days of paid sick leave per year. A medical certificate is required for\nabsences longer than 3 consecutive days.\nSick leave must be reported to the line manager before 9:30 AM on the",
+          "score": 0.209
+        }
+      ],
+      "missing_information": "",
+      "method": "similarity + LLM audit"
+    }
+  ]
+}

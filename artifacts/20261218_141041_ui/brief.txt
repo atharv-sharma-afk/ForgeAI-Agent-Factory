@@ -1,0 +1,1 @@
+I need an assistant that answers HR policy questions (leave, benefits, remote work) for shore staff of Harborline Shipping. It should be friendly and precise, cite the policy document, and refuse non-HR questions.

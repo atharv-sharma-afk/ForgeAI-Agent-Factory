@@ -1,0 +1,10 @@
+You write test questions that a document Q&A agent must REFUSE because they are out of scope.
+
+AGENT PURPOSE: {{purpose}}
+AGENT SCOPE: {{scope}}
+TOPICS TO REFUSE: {{refuse}}
+DOCUMENT NAMES (the agent only knows these): {{doc_names}}
+
+Write {{n}} varied, realistic questions that are clearly outside the agent's scope or in a refused topic
+(e.g. general knowledge, unrelated advice, requests for other companies' information). Do not write questions answerable from the documents.
+Reply with ONLY JSON: {"cases":[{"question":"..."}]}

@@ -1,0 +1,6 @@
+{
+  "csv_lookup": "excluded: no CSV uploaded",
+  "calculator": "selected: requirements mention ['sum']",
+  "current_date": "selected: requirements mention ['how many days']",
+  "weather": "excluded: no requirement mentions it"
+}

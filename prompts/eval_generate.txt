@@ -1,0 +1,12 @@
+You write test questions for a document Q&A agent. Use ONLY the excerpt(s) below.
+
+EXCERPT(S):
+{{excerpts}}
+
+TASK: {{task_desc}}
+Write {{n}} question(s). For each give:
+- "question": a self-contained question a real user would ask (no mention of 'the excerpt')
+- "expected_key_facts": 1-4 short facts (numbers, names, durations, conditions) that a correct answer must contain
+- "supporting_evidence": {{evidence_desc}} COPIED VERBATIM (character for character) from the excerpt(s)
+
+Reply with ONLY JSON: {"cases":[{"question":"...","expected_key_facts":["..."],"supporting_evidence":["..."]}]}

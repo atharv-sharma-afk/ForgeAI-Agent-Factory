@@ -1,0 +1,26 @@
+{
+  "unattended": false,
+  "qa": [
+    {
+      "question": "What specific HR policies should the assistant prioritize for shore staff? (e.g., leave, benefits, remote work)",
+      "answer": "leave, benefits, and remote work policies for shore staff."
+    },
+    {
+      "question": "Should the assistant provide a summary of the policies or just direct the user to the full document?",
+      "answer": "direct the user to the full document."
+    },
+    {
+      "question": "Are there any specific HR policies that should not be covered by the assistant (e.g., non-HR questions)?",
+      "answer": "non-HR questions."
+    },
+    {
+      "question": "Should the assistant provide a direct link to the relevant policy document for each question?",
+      "answer": "Yes."
+    },
+    {
+      "question": "What is the preferred answer format for the assistant (e.g., FAQ, direct links, etc.)?",
+      "answer": "direct links."
+    }
+  ],
+  "document_warnings": {}
+}

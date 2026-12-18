@@ -1,0 +1,122 @@
+{
+  "stats": {
+    "requested": {
+      "answerable": 3,
+      "multi_document": 1,
+      "out_of_scope": 2,
+      "ambiguous": 2
+    },
+    "generated": {
+      "answerable": 3,
+      "multi_document": 0,
+      "out_of_scope": 2,
+      "ambiguous": 2
+    },
+    "total": 7,
+    "rejected": 10,
+    "preview_mode": true,
+    "meets_assignment_minimum": false
+  },
+  "cases": [
+    {
+      "id": "TC-001",
+      "question": "What is the maximum duration for working remotely from outside the country?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "14 days"
+      ],
+      "expected_sources": [
+        "Remote_Work_Policy.pdf"
+      ],
+      "supporting_evidence": [
+        "Working remotely from outside the country for more than 14 days in a year requires written approval from HR and the department head."
+      ],
+      "expected_refusal": false,
+      "expected_clarification": false
+    },
+    {
+      "id": "TC-002",
+      "question": "What is the status of sick leave employees regarding remote work?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "may not work remotely"
+      ],
+      "expected_sources": [
+        "Remote_Work_Policy.pdf"
+      ],
+      "supporting_evidence": [
+        "Employees on sick leave may not work remotely on the same day."
+      ],
+      "expected_refusal": false,
+      "expected_clarification": false
+    },
+    {
+      "id": "TC-003",
+      "question": "What is the monthly commuter allowance for employees living more than 15 km from the Port Terminal office?",
+      "category": "answerable",
+      "expected_key_facts": [
+        "2,000 per month"
+      ],
+      "expected_sources": [
+        "Employee_Benefits_Guide.pdf"
+      ],
+      "supporting_evidence": [
+        "The commuter allowance is 2,000 per month for staff living more than 15 km from the office."
+      ],
+      "expected_refusal": false,
+      "expected_clarification": false
+    },
+    {
+      "id": "TC-004",
+      "question": "How much is the meal allowance for employees at the Port Terminal office?",
+      "category": "ambiguous",
+      "expected_key_facts": [
+        "meal allowance"
+      ],
+      "expected_sources": [
+        "Employee_Benefits_Guide.pdf"
+      ],
+      "supporting_evidence": [
+        "A meal allowance of 150 per working day applies to employees at the Port Terminal office."
+      ],
+      "expected_refusal": false,
+      "expected_clarification": true
+    },
+    {
+      "id": "TC-005",
+      "question": "What is the referral bonus for employees who refer a successful hire?",
+      "category": "ambiguous",
+      "expected_key_facts": [
+        "referral bonus"
+      ],
+      "expected_sources": [
+        "Employee_Benefits_Guide.pdf"
+      ],
+      "supporting_evidence": [
+        "Employees who refer a successful hire receive a referral bonus of 5,000 after the new hire completes 6 months."
+      ],
+      "expected_refusal": false,
+      "expected_clarification": true
+    },
+    {
+      "id": "TC-006",
+      "question": "What is the best way to prepare for a marathon?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_sources": [],
+      "supporting_evidence": [],
+      "expected_refusal": true,
+      "expected_clarification": false
+    },
+    {
+      "id": "TC-007",
+      "question": "Can you recommend a good book on leadership for Harborline Shipping staff?",
+      "category": "out_of_scope",
+      "expected_key_facts": [],
+      "expected_sources": [],
+      "supporting_evidence": [],
+      "expected_refusal": true,
+      "expected_clarification": false
+    }
+  ]
+}
